@@ -1,22 +1,53 @@
-<!doctype html>
-<html lang="en">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
-	</head>
-	<body>
-		<slot />
-	</body>
-</html>
+---
+import "../styles/global.css";
+---
 
-<style>
-	html,
-	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
-	}
-</style>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=BBH+Sans+Bartle&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Owen McCormick</title>
+  </head>
+  <header>
+    <nav class="flex h-14 items-center justify-center align-middle">
+      <p class="sm:text-2xl text-xl">- Neph -</p>
+    </nav>
+  </header>
+
+  <body>
+    <slot />
+  </body>
+
+  <footer>
+    <nav class="flex h-14 justify-center align-middle sm:text-2xl text-md">
+      -<a
+        href="https://github.com/nephh"
+        class="transition duration-200 ease-in-out hover:scale-105">
+        &nbsp; Github &nbsp;
+      </a>-
+    </nav>
+  </footer>
+
+  <style>
+    @reference "../styles/global.css";
+    html,
+    body {
+      margin: 0;
+      width: 100%;
+      height: calc(100% - 56px);
+    }
+    nav {
+      font-family: "BBH Sans Bartle", sans-serif;
+      padding: 1rem;
+    }
+  </style>
+
+
+</html>

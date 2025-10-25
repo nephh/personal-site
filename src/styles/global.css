@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+html::selection {
+  @apply bg-zinc-800 text-zinc-100;
+}
+
+html {
+  font-family: "BBH Sans Bartle", sans-serif;
+}
